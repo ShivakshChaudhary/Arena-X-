@@ -1,0 +1,322 @@
+{
+  "users": [
+    {
+      "_id": "6b2516debc7a82b6b7235ec7",
+      "email": "impactgamingop@gamil.com",
+      "phone": "62356235235",
+      "password": "$2b$10$/NGSuECmX4N9D7cbEtXIr..Ei/NYyGItPn.mV6q/u6c/bCyLJWbNu",
+      "uid": "62356235235",
+      "role": "player",
+      "isVerified": true,
+      "isDisqualified": false,
+      "createdAt": "2026-12-18T11:19:58.140Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b253e7bcc1ab27aa4ba4771",
+      "id": "user_1797602939195",
+      "email": "shivakshchaudhary2010@gmail.com",
+      "phone": "8077584074",
+      "passwordHash": "a8af93097b9378e08a216c0f8df1ca9dfa49db6f3139df0b3ff634c6eda9ccf23e5ed36956324d7cd6016e83c03b5d077146e87c0c8cae1a822fd82749a1c88a",
+      "salt": "ffc066ae3eef22dfb47037e19e90df1c",
+      "isVerified": true,
+      "role": "admin",
+      "createdAt": "2026-12-18T14:08:59.195Z",
+      "updatedAt": "2026-12-18T14:27:24.785Z"
+    },
+    {
+      "_id": "6b254741e25ee128d96b1168",
+      "id": "user_admin_shivakshchaudhary2009_gmail_com",
+      "email": "shivakshchaudhary2009@gmail.com",
+      "phone": "9876543210",
+      "passwordHash": "22c3f4023381fbd7465b35b072e7eca91a48bf24b31001a290a81513cb9b2e7552b7a23be7ee6f28a91eeb506392742f873581193e1a4a5e2a3bf4208cc1218e",
+      "salt": "e4d5433bbe1eabed5789f81bf0db7fab",
+      "isVerified": true,
+      "role": "admin",
+      "createdAt": "2026-12-18T14:46:25.358Z",
+      "updatedAt": "2026-12-18T14:46:25.358Z"
+    },
+    {
+      "_id": "6b254741e25ee128d96b116b",
+      "id": "user_admin_admin_arenax_gg",
+      "email": "admin@arenax.gg",
+      "phone": "9876543210",
+      "passwordHash": "47275efeb784e080388a225af96fbc555d43206e6cf52f4f6dc80ca197fd196cd5aff94e9260d0b6109ec355d53cfee5f2641629a560ed9a9d21af8efefb33c9",
+      "salt": "d9418a196a8f466d210e9bb7cbfc895a",
+      "isVerified": true,
+      "role": "admin",
+      "createdAt": "2026-12-18T14:46:25.849Z",
+      "updatedAt": "2026-12-18T14:46:25.849Z"
+    }
+  ],
+  "userProfiles": [
+    {
+      "_id": "6b253e7bcc1ab27aa4ba4770",
+      "userId": "user_1797602939195",
+      "username": "shivakshchaudhary69",
+      "totalEarnings": 0,
+      "matchesPlayed": 0,
+      "matchesWon": 0
+    },
+    {
+      "_id": "6b254741e25ee128d96b1169",
+      "userId": "user_admin_shivakshchaudhary2009_gmail_com",
+      "username": "shivakshchaudhary2009",
+      "totalEarnings": 0,
+      "matchesPlayed": 0,
+      "matchesWon": 0
+    },
+    {
+      "_id": "6b254742e25ee128d96b116c",
+      "userId": "user_admin_admin_arenax_gg",
+      "username": "admin",
+      "totalEarnings": 0,
+      "matchesPlayed": 0,
+      "matchesWon": 0
+    }
+  ],
+  "gameProfiles": [
+    {
+      "id": "gp_1797657750241",
+      "userId": "user_1797602939195",
+      "game": "FreeFire",
+      "gameUid": "734673679563978",
+      "inGameUsername": "OG MAN",
+      "updatedAt": "2026-12-19T05:22:30.241Z",
+      "_id": "6b261496fd862a8dde2dafb8"
+    }
+  ],
+  "tournaments": [
+    {
+      "_id": "6b26136e5b3b4ebabf17085d",
+      "id": "tourn_1797657454115",
+      "title": "Free Fire Championship",
+      "game": "FreeFire",
+      "organizer": "Arena X Esports",
+      "entryFee": 20,
+      "prizePool": 120,
+      "firstPrize": 90,
+      "perKillReward": 2,
+      "matchType": "Solo",
+      "map": "Bermuda",
+      "minSlots": 10,
+      "maxSlots": 10,
+      "registeredCount": 1,
+      "registrationDeadline": "2026-12-20T05:17:34.115Z",
+      "matchDateTime": "2026-12-25T08:30:00.000Z",
+      "status": "Registration Open",
+      "bannerImage": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1200&q=80",
+      "rules": [
+        "Mobile phones only.",
+        "Room ID unlocks 20 min before match.",
+        "Emulators strictly forbidden."
+      ],
+      "description": "Competitive FreeFire Solo esports championship on Bermuda.",
+      "prizeDistribution": [
+        {
+          "position": 1,
+          "reward": 60,
+          "percentage": 50
+        },
+        {
+          "position": 2,
+          "reward": 36,
+          "percentage": 30
+        },
+        {
+          "position": 3,
+          "reward": 24,
+          "percentage": 20
+        }
+      ],
+      "createdAt": "2026-12-19T05:17:34.115Z"
+    }
+  ],
+  "tournamentRegistrations": [
+    {
+      "id": "reg_1797657750241_ixz00",
+      "tournamentId": "tourn_1797657454115",
+      "userId": "user_1797602939195",
+      "gameUid": "734673679563978",
+      "inGameUsername": "OG MAN",
+      "entryFeeOriginal": 20,
+      "discountAmount": 20,
+      "finalAmountPaid": 0,
+      "couponCode": "TAN50",
+      "paymentId": "pay_1797657750241",
+      "paymentStatus": "free_coupon",
+      "registrationId": "REG-FREE-37696",
+      "slotNumber": 1,
+      "createdAt": "2026-12-19T05:22:30.241Z",
+      "_id": "6b261496fd862a8dde2dafb7"
+    }
+  ],
+  "coupons": [
+    {
+      "_id": "6b26143e7580a81f7fa6e035",
+      "id": "coup_1797657662381",
+      "code": "TAN50",
+      "discountType": "fixed",
+      "discountValue": 20,
+      "maxDiscount": null,
+      "minPurchase": 0,
+      "maxUses": 1,
+      "currentUses": 1,
+      "validFrom": "2026-12-19T05:21:02.381Z",
+      "validUntil": "2027-01-18T05:21:02.381Z",
+      "isActive": true,
+      "createdBy": "user_1797602939195"
+    },
+    {
+      "id": "coup_1797657821717",
+      "code": "TAN69",
+      "discountType": "fixed",
+      "discountValue": 20,
+      "minPurchase": 0,
+      "maxUses": 100,
+      "currentUses": 0,
+      "validFrom": "2026-12-19T05:23:41.717Z",
+      "validUntil": "2027-01-18T05:23:41.717Z",
+      "isActive": true,
+      "createdBy": "user_1797602939195",
+      "_id": "6b2614defd862a8dde2dafbd"
+    }
+  ],
+  "couponUsages": [
+    {
+      "id": "cu_1797657750241",
+      "couponId": "coup_1797657662381",
+      "userId": "user_1797602939195",
+      "tournamentId": "tourn_1797657454115",
+      "discountAmount": 20,
+      "usedAt": "2026-12-19T05:22:30.241Z",
+      "_id": "6b261496fd862a8dde2dafb6"
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay_1797657750241",
+      "registrationId": "REG-FREE-37696",
+      "userId": "user_1797602939195",
+      "amount": 0,
+      "currency": "INR",
+      "status": "free_coupon",
+      "gateway": "coupon_full",
+      "paymentSignature": "sig_sqt1t5mjf5",
+      "createdAt": "2026-12-19T05:22:30.241Z",
+      "_id": "6b261497fd862a8dde2dafba"
+    }
+  ],
+  "roomCredentials": [
+    {
+      "id": "rc_1797657778871",
+      "tournamentId": "tourn_1797657454115",
+      "roomId": "37563965",
+      "roomPassword": "meow",
+      "releaseTime": "2026-12-19T05:22:57.871Z",
+      "matchTime": "2026-12-25T08:30:00.000Z",
+      "isReleased": true,
+      "releaseNotes": "Join on your registered slot.",
+      "_id": "6b2614b3fd862a8dde2dafbb"
+    }
+  ],
+  "tournamentResults": [],
+  "notifications": [
+    {
+      "_id": "6b253e7ccc1ab27aa4ba4774",
+      "id": "notif_1797602939195",
+      "userId": "user_1797602939195",
+      "title": "Welcome to Arena X!",
+      "message": "Your account is verified. Complete your BGMI or Free Fire game profile to join tournaments.",
+      "type": "system",
+      "read": true,
+      "createdAt": "2026-12-18T14:08:59.195Z"
+    },
+    {
+      "id": "notif_1797657750241",
+      "userId": "user_1797602939195",
+      "title": "Joined Free Fire Championship",
+      "message": "Slot #1 reserved successfully. Your Registration ID is REG-FREE-37696. Room details will unlock before match.",
+      "type": "registration",
+      "read": false,
+      "createdAt": "2026-12-19T05:22:30.241Z",
+      "_id": "6b261496fd862a8dde2dafb9"
+    },
+    {
+      "id": "notif_1797657778871_0s60",
+      "userId": "user_1797602939195",
+      "title": "Room Credentials Ready!",
+      "message": "Room details for Free Fire Championship are now live! Room ID: 37563965, Password: meow. Join Slot #1.",
+      "type": "room_credential",
+      "read": false,
+      "createdAt": "2026-12-19T05:22:58.871Z",
+      "_id": "6b2614b3fd862a8dde2dafbc"
+    }
+  ],
+  "wallets": [
+    {
+      "_id": "6b253e7bcc1ab27aa4ba4772",
+      "id": "wal_user_1797602939195",
+      "userId": "user_1797602939195",
+      "balance": 0,
+      "currency": "INR",
+      "updatedAt": "2026-12-18T14:08:59.195Z"
+    },
+    {
+      "_id": "6b254741e25ee128d96b116a",
+      "id": "wal_user_admin_shivakshchaudhary2009_gmail_com",
+      "userId": "user_admin_shivakshchaudhary2009_gmail_com",
+      "balance": 0,
+      "currency": "INR",
+      "updatedAt": "2026-12-18T14:46:25.685Z"
+    },
+    {
+      "_id": "6b254742e25ee128d96b116d",
+      "id": "wal_user_admin_admin_arenax_gg",
+      "userId": "user_admin_admin_arenax_gg",
+      "balance": 0,
+      "currency": "INR",
+      "updatedAt": "2026-12-18T14:46:26.173Z"
+    }
+  ],
+  "walletTransactions": [],
+  "otpVerifications": [
+    {
+      "id": "otp_1797657891707",
+      "email": "hoxiv82798@datingbomb.com",
+      "otp": "865169",
+      "expiresAt": "2026-12-19T05:29:51.707Z",
+      "attempts": 0,
+      "type": "register",
+      "userData": {
+        "phone": "7847748488",
+        "passwordHash": "beb9c52c588609cb7eca228446e572d61df03cd0e53008e2814c44ca1763417ff01c19684fa39c42af01ed311eec60c490ed6f858783d633e37bea5ca57e133c",
+        "salt": "0b367a367ea1b1a0163a73ee4c0c40dd"
+      },
+      "createdAt": "2026-12-19T05:24:51.707Z"
+    }
+  ],
+  "sessions": [
+    {
+      "_id": "6b253eb4cc1ab27aa4ba4778",
+      "token": "c0a306035c9997cc1fabbc59b479a3114d34ddf356c0840a9b6da42101b4ba27",
+      "userId": "user_1797602939195",
+      "role": "user",
+      "expiresAt": "2026-12-25T14:09:55.662Z"
+    },
+    {
+      "_id": "6b253eb8cc1ab27aa4ba4779",
+      "token": "19c3c6cef8791916686f46aa7b0aef9c1de8beca858d9920aaad8999349f3d3c",
+      "userId": "user_1797602939195",
+      "role": "user",
+      "expiresAt": "2026-12-25T14:09:59.697Z"
+    },
+    {
+      "_id": "6b260f0c5b3b4ebabf17085c",
+      "token": "af79871b336d7989db5e50420d174efb290ae9a208ed0952f0136810097c1d31",
+      "userId": "user_1797602939195",
+      "role": "admin",
+      "expiresAt": "2026-12-26T04:58:51.734Z"
+    }
+  ]
+}
