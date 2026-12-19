@@ -1,6 +1,0 @@
-{
-  "name": "Arena X - BGMI & Free Fire Esports Tournament Platform",
-  "description": "The premier competitive esports arena for BGMI and Free Fire tournaments with verified rooms, automated rewards, and instant matchmaking.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
